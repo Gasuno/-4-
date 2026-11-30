@@ -1,0 +1,866 @@
+[
+  {
+    "id": "law-001",
+    "category": "law",
+    "subCategory": "指定数量",
+    "type": "marubatsu",
+    "question": "ガソリンの指定数量は200リットルである。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 0,
+    "explanation": "ガソリンは第1石油類の非水溶性液体で、指定数量は200Lです。水溶性液体（アセトンなど）は400Lです。"
+  },
+  {
+    "id": "law-002",
+    "category": "law",
+    "subCategory": "指定数量",
+    "type": "marubatsu",
+    "question": "灯油の指定数量は2,000リットルである。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 1,
+    "explanation": "灯油は第2石油類の非水溶性液体で、指定数量は1,000Lです。2,000Lは第2石油類の水溶性液体（酢酸など）です。"
+  },
+  {
+    "id": "law-003",
+    "category": "law",
+    "subCategory": "指定数量",
+    "type": "choice",
+    "question": "次のうち、指定数量が最も少ないものはどれか。",
+    "choices": [
+      "ガソリン",
+      "アルコール類",
+      "特殊引火物",
+      "重油",
+      "動植物油類"
+    ],
+    "answerIndex": 2,
+    "explanation": "特殊引火物は50Lで最も少なく、ガソリン200L、アルコール類400L、重油2,000L、動植物油類10,000Lです。"
+  },
+  {
+    "id": "law-004",
+    "category": "law",
+    "subCategory": "指定数量",
+    "type": "choice",
+    "question": "ガソリン1,000Lと灯油2,000Lを同一の場所で貯蔵する場合、指定数量の倍数はいくつか。",
+    "choices": [
+      "3",
+      "5",
+      "7",
+      "10",
+      "12"
+    ],
+    "answerIndex": 2,
+    "explanation": "ガソリン 1,000÷200＝5、灯油 2,000÷1,000＝2。合計で7倍です。"
+  },
+  {
+    "id": "law-005",
+    "category": "law",
+    "subCategory": "指定数量",
+    "type": "marubatsu",
+    "question": "指定数量未満の危険物の貯蔵・取扱いの基準は、市町村条例で定められる。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 0,
+    "explanation": "指定数量以上は消防法（政令等）で、指定数量未満は市町村条例で規制されます。"
+  },
+  {
+    "id": "law-006",
+    "category": "law",
+    "subCategory": "品名",
+    "type": "marubatsu",
+    "question": "重油は第3石油類に該当する。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 0,
+    "explanation": "第3石油類は1気圧・20℃で液体、引火点70℃以上200℃未満のもので、重油やクレオソート油が該当します。"
+  },
+  {
+    "id": "law-007",
+    "category": "law",
+    "subCategory": "品名",
+    "type": "marubatsu",
+    "question": "第1石油類とは、1気圧において引火点が21℃未満のものをいう。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 0,
+    "explanation": "第1石油類は引火点21℃未満、第2石油類は21℃以上70℃未満、第3石油類は70℃以上200℃未満、第4石油類は200℃以上250℃未満です。"
+  },
+  {
+    "id": "law-008",
+    "category": "law",
+    "subCategory": "品名",
+    "type": "marubatsu",
+    "question": "二硫化炭素は第1石油類に該当する。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 1,
+    "explanation": "二硫化炭素は発火点が90℃と低く、特殊引火物に該当します。ジエチルエーテル、アセトアルデヒド、酸化プロピレンも特殊引火物です。"
+  },
+  {
+    "id": "law-009",
+    "category": "law",
+    "subCategory": "許可・届出",
+    "type": "marubatsu",
+    "question": "製造所等を設置しようとする者は、市町村長等の許可を受けなければならない。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 0,
+    "explanation": "製造所等の設置・変更は市町村長等の許可が必要です。工事完了後は完成検査に合格してから使用を開始します。"
+  },
+  {
+    "id": "law-010",
+    "category": "law",
+    "subCategory": "許可・届出",
+    "type": "marubatsu",
+    "question": "製造所等の位置・構造・設備を変更せずに、貯蔵する危険物の品名・数量を変更する場合は、変更しようとする日の10日前までに市町村長等に届け出る。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 0,
+    "explanation": "品名・数量・指定数量の倍数の変更は、変更しようとする日の10日前までの届出です（許可ではありません）。"
+  },
+  {
+    "id": "law-011",
+    "category": "law",
+    "subCategory": "許可・届出",
+    "type": "marubatsu",
+    "question": "指定数量以上の危険物を仮に貯蔵する場合は、市町村長等の承認を受ければ30日以内に限り可能である。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 1,
+    "explanation": "仮貯蔵・仮取扱いは、所轄の消防長または消防署長の承認を受けて10日以内に限り可能です。"
+  },
+  {
+    "id": "law-012",
+    "category": "law",
+    "subCategory": "許可・届出",
+    "type": "choice",
+    "question": "次のうち、「遅滞なく」市町村長等に届け出ればよいものはどれか。",
+    "choices": [
+      "製造所等の設置",
+      "製造所等の位置の変更",
+      "危険物保安監督者の選任",
+      "予防規程の作成",
+      "危険物の品名の変更"
+    ],
+    "answerIndex": 2,
+    "explanation": "危険物保安監督者の選任・解任、製造所等の譲渡・引渡し、用途の廃止は遅滞なく届出です。設置・変更は許可、予防規程は認可、品名変更は10日前までの届出です。"
+  },
+  {
+    "id": "law-013",
+    "category": "law",
+    "subCategory": "免状",
+    "type": "marubatsu",
+    "question": "危険物取扱者免状は、都道府県知事が交付する。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 0,
+    "explanation": "免状は試験に合格した者に都道府県知事が交付します。"
+  },
+  {
+    "id": "law-014",
+    "category": "law",
+    "subCategory": "免状",
+    "type": "marubatsu",
+    "question": "免状の写真が撮影から10年を経過した場合は、免状の書換えを申請しなければならない。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 0,
+    "explanation": "氏名・本籍地の属する都道府県の変更、写真が10年経過した場合は書換えを申請します。現住所の変更は書換え不要です。"
+  },
+  {
+    "id": "law-015",
+    "category": "law",
+    "subCategory": "免状",
+    "type": "marubatsu",
+    "question": "乙種第4類の危険物取扱者は、すべての類の危険物について無資格者の取扱いに立ち会うことができる。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 1,
+    "explanation": "乙種の立会いは、免状に指定された類（乙4なら第4類）に限られます。甲種はすべての類、丙種は立会いできません。"
+  },
+  {
+    "id": "law-016",
+    "category": "law",
+    "subCategory": "保安講習",
+    "type": "marubatsu",
+    "question": "製造所等で危険物の取扱作業に従事する危険物取扱者は、原則として3年以内ごとに保安講習を受けなければならない。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 0,
+    "explanation": "従事することとなった日から1年以内に受講し、その後は受講日以後の最初の4月1日から3年以内ごとに受講します。"
+  },
+  {
+    "id": "law-017",
+    "category": "law",
+    "subCategory": "定期点検",
+    "type": "marubatsu",
+    "question": "定期点検は原則として1年に1回以上行い、その記録は3年間保存しなければならない。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 0,
+    "explanation": "定期点検は1年に1回以上、記録の保存は3年間です。"
+  },
+  {
+    "id": "law-018",
+    "category": "law",
+    "subCategory": "定期点検",
+    "type": "choice",
+    "question": "次の製造所等のうち、定期点検を実施しなくてよいものはどれか。",
+    "choices": [
+      "地下タンク貯蔵所",
+      "移動タンク貯蔵所",
+      "地下タンクを有する給油取扱所",
+      "屋内タンク貯蔵所",
+      "地下タンクを有する製造所"
+    ],
+    "answerIndex": 3,
+    "explanation": "屋内タンク貯蔵所、簡易タンク貯蔵所、販売取扱所は定期点検の対象外です。地下タンク貯蔵所と移動タンク貯蔵所は規模にかかわらず対象です。"
+  },
+  {
+    "id": "law-019",
+    "category": "law",
+    "subCategory": "保安距離",
+    "type": "choice",
+    "question": "製造所と学校・病院との間に確保しなければならない保安距離はどれか。",
+    "choices": [
+      "10m以上",
+      "20m以上",
+      "30m以上",
+      "50m以上",
+      "100m以上"
+    ],
+    "answerIndex": 2,
+    "explanation": "一般住居10m、高圧ガス施設20m、学校・病院・劇場等30m、重要文化財50m以上です。"
+  },
+  {
+    "id": "law-020",
+    "category": "law",
+    "subCategory": "保安距離",
+    "type": "marubatsu",
+    "question": "給油取扱所には保安距離を確保する必要がある。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 1,
+    "explanation": "保安距離が必要なのは製造所、屋内貯蔵所、屋外タンク貯蔵所、屋外貯蔵所、一般取扱所です。給油取扱所は不要です。"
+  },
+  {
+    "id": "law-021",
+    "category": "law",
+    "subCategory": "移動タンク貯蔵所",
+    "type": "marubatsu",
+    "question": "移動タンク貯蔵所で危険物を移送する場合、乗車する危険物取扱者は免状を携帯しなければならない。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 0,
+    "explanation": "移送時は、その危険物を取り扱える危険物取扱者が乗車し、免状を携帯する必要があります。"
+  },
+  {
+    "id": "law-022",
+    "category": "law",
+    "subCategory": "消火設備",
+    "type": "choice",
+    "question": "第5種の消火設備に該当するものはどれか。",
+    "choices": [
+      "屋内消火栓設備",
+      "スプリンクラー設備",
+      "泡消火設備",
+      "大型消火器",
+      "乾燥砂"
+    ],
+    "answerIndex": 4,
+    "explanation": "第1種は消火栓、第2種はスプリンクラー、第3種は泡・粉末などの固定設備、第4種は大型消火器、第5種は小型消火器・乾燥砂・水バケツなどです。"
+  },
+  {
+    "id": "law-023",
+    "category": "law",
+    "subCategory": "消火設備",
+    "type": "marubatsu",
+    "question": "危険物の所要単位は、指定数量の10倍を1所要単位とする。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 0,
+    "explanation": "危険物については指定数量の10倍が1所要単位です。"
+  },
+  {
+    "id": "law-024",
+    "category": "law",
+    "subCategory": "運搬",
+    "type": "marubatsu",
+    "question": "液体の危険物を運搬容器に収納するときは、内容積の98%以下の収納率とし、55℃で漏れないよう十分な空間容積を確保する。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 0,
+    "explanation": "液体は98%以下（55℃で漏れない空間容積）、固体は95%以下です。"
+  },
+  {
+    "id": "law-025",
+    "category": "law",
+    "subCategory": "運搬",
+    "type": "marubatsu",
+    "question": "指定数量以上の危険物を車両で運搬する場合、その車両に「危」の標識を掲げなければならない。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 0,
+    "explanation": "0.3m平方の黒地に黄色の反射塗料で「危」と表示した標識を、車両の前後の見やすい箇所に掲げます。"
+  },
+  {
+    "id": "law-026",
+    "category": "law",
+    "subCategory": "運搬",
+    "type": "marubatsu",
+    "question": "危険物を車両で運搬する場合は、数量にかかわらず危険物取扱者が同乗しなければならない。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 1,
+    "explanation": "運搬（容器による）には危険物取扱者の同乗は不要です。移動タンク貯蔵所による「移送」の場合は乗車が必要です。"
+  },
+  {
+    "id": "pc-001",
+    "category": "physics_chemistry",
+    "subCategory": "燃焼",
+    "type": "marubatsu",
+    "question": "燃焼の三要素とは、可燃物、酸素供給源、点火源（熱源）である。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 0,
+    "explanation": "この3つのうち1つでも欠けると燃焼は起こりません。消火はこのどれかを取り除くことです。"
+  },
+  {
+    "id": "pc-002",
+    "category": "physics_chemistry",
+    "subCategory": "燃焼",
+    "type": "marubatsu",
+    "question": "引火点とは、可燃性液体が空気中で点火したとき燃焼するのに十分な濃度の蒸気を液面上に発生する最低の液温をいう。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 0,
+    "explanation": "引火点は「火を近づけて燃える」最低液温、発火点は「火源なしで自ら燃え出す」最低温度です。"
+  },
+  {
+    "id": "pc-003",
+    "category": "physics_chemistry",
+    "subCategory": "燃焼",
+    "type": "marubatsu",
+    "question": "発火点とは、点火源を与えなくても空気中で加熱すると自ら燃え出す最低の温度をいう。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 0,
+    "explanation": "一般に発火点は引火点より高い温度です（例：ガソリンの引火点−40℃以下、発火点約300℃）。"
+  },
+  {
+    "id": "pc-004",
+    "category": "physics_chemistry",
+    "subCategory": "燃焼",
+    "type": "choice",
+    "question": "ガソリンの燃焼範囲を1.4〜7.6vol%とする。次のうち燃焼可能な混合気はどれか。",
+    "choices": [
+      "空気100Lにガソリン蒸気1Lを混合",
+      "空気95Lにガソリン蒸気5Lを混合",
+      "空気90Lにガソリン蒸気10Lを混合",
+      "空気80Lにガソリン蒸気20Lを混合",
+      "空気50Lにガソリン蒸気50Lを混合"
+    ],
+    "answerIndex": 1,
+    "explanation": "濃度＝蒸気÷(空気＋蒸気)。5÷100＝5vol%で範囲内です。1÷101≒1.0%は下限未満、10%以上は上限超えです。"
+  },
+  {
+    "id": "pc-005",
+    "category": "physics_chemistry",
+    "subCategory": "燃焼",
+    "type": "marubatsu",
+    "question": "燃焼範囲の下限値が低く、範囲が広い物質ほど危険性が高い。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 0,
+    "explanation": "下限値が低いほど少ない蒸気で燃え、範囲が広いほど燃える条件が多くなります。"
+  },
+  {
+    "id": "pc-006",
+    "category": "physics_chemistry",
+    "subCategory": "燃焼",
+    "type": "marubatsu",
+    "question": "熱伝導率の大きい物質ほど燃えやすい。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 1,
+    "explanation": "熱伝導率が小さいほど熱が逃げにくく、温度が上がりやすいので燃えやすくなります。"
+  },
+  {
+    "id": "pc-007",
+    "category": "physics_chemistry",
+    "subCategory": "燃焼",
+    "type": "marubatsu",
+    "question": "一般に空気中の酸素濃度が約14〜15vol%以下になると、燃焼は継続しにくくなる。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 0,
+    "explanation": "窒息消火は酸素濃度を下げて燃焼を止める方法です（空気中の酸素は約21%）。"
+  },
+  {
+    "id": "pc-008",
+    "category": "physics_chemistry",
+    "subCategory": "自然発火",
+    "type": "marubatsu",
+    "question": "乾性油がしみ込んだ布を積み重ねておくと、酸化熱が蓄積して自然発火することがある。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 0,
+    "explanation": "よう素価が大きい乾性油（アマニ油など）は酸化しやすく、熱がこもると自然発火します。"
+  },
+  {
+    "id": "pc-009",
+    "category": "physics_chemistry",
+    "subCategory": "静電気",
+    "type": "marubatsu",
+    "question": "電気の不導体（絶縁性が高い物質）ほど静電気が蓄積しやすい。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 0,
+    "explanation": "電気を通しにくいため電荷が逃げにくく、蓄積しやすくなります。第4類危険物の多くが該当します。"
+  },
+  {
+    "id": "pc-010",
+    "category": "physics_chemistry",
+    "subCategory": "静電気",
+    "type": "marubatsu",
+    "question": "湿度が低いほど静電気は蓄積しにくい。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 1,
+    "explanation": "湿度が高いと空気中の水分を通じて電荷が逃げるため、蓄積しにくくなります。乾燥時ほど蓄積しやすいです。"
+  },
+  {
+    "id": "pc-011",
+    "category": "physics_chemistry",
+    "subCategory": "静電気",
+    "type": "choice",
+    "question": "静電気の発生・蓄積を防ぐ方法として誤っているものはどれか。",
+    "choices": [
+      "配管内の流速を遅くする",
+      "容器や配管を接地（アース）する",
+      "室内の湿度を高くする",
+      "合成繊維の衣服を着用する",
+      "導電性の床材や靴を使用する"
+    ],
+    "answerIndex": 3,
+    "explanation": "合成繊維は帯電しやすいため不適切です。木綿など帯電しにくい衣服を着用します。"
+  },
+  {
+    "id": "pc-012",
+    "category": "physics_chemistry",
+    "subCategory": "熱",
+    "type": "choice",
+    "question": "20℃の水100gを40℃にするのに必要な熱量はおよそいくらか。水の比熱は4.19J/(g・K)とする。",
+    "choices": [
+      "0.42kJ",
+      "4.19kJ",
+      "8.38kJ",
+      "16.8kJ",
+      "41.9kJ"
+    ],
+    "answerIndex": 2,
+    "explanation": "Q＝質量×比熱×温度差＝100×4.19×20＝8,380J≒8.38kJです。"
+  },
+  {
+    "id": "pc-013",
+    "category": "physics_chemistry",
+    "subCategory": "熱",
+    "type": "marubatsu",
+    "question": "熱の移動の仕方には、伝導、対流、放射（ふく射）の3つがある。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 0,
+    "explanation": "固体内を伝わるのが伝導、液体・気体の流れによるのが対流、電磁波で伝わるのが放射です。"
+  },
+  {
+    "id": "pc-014",
+    "category": "physics_chemistry",
+    "subCategory": "物質の状態",
+    "type": "marubatsu",
+    "question": "液体の沸点は、外圧が高くなると低くなる。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 1,
+    "explanation": "外圧が高くなると沸点は高くなります。圧力鍋で100℃以上になるのはこのためです。"
+  },
+  {
+    "id": "pc-015",
+    "category": "physics_chemistry",
+    "subCategory": "物理変化・化学変化",
+    "type": "choice",
+    "question": "次のうち、化学変化はどれか。",
+    "choices": [
+      "氷が融けて水になる",
+      "ドライアイスが昇華する",
+      "鉄がさびる",
+      "ガソリンが蒸発する",
+      "砂糖が水に溶ける"
+    ],
+    "answerIndex": 2,
+    "explanation": "鉄のさびは酸化という化学変化です。融解・昇華・蒸発・溶解は物理変化です。"
+  },
+  {
+    "id": "pc-016",
+    "category": "physics_chemistry",
+    "subCategory": "物質の分類",
+    "type": "choice",
+    "question": "次のうち、混合物はどれか。",
+    "choices": [
+      "水",
+      "酸素",
+      "二酸化炭素",
+      "ガソリン",
+      "エタノール"
+    ],
+    "answerIndex": 3,
+    "explanation": "ガソリンは多くの炭化水素の混合物です。酸素は単体、水・二酸化炭素・エタノールは化合物です。"
+  },
+  {
+    "id": "pc-017",
+    "category": "physics_chemistry",
+    "subCategory": "酸化・還元",
+    "type": "marubatsu",
+    "question": "物質が酸素と結合することや、水素を失うことを酸化という。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 0,
+    "explanation": "酸化：酸素と結合・水素を失う・電子を失う。還元はその逆です。"
+  },
+  {
+    "id": "pc-018",
+    "category": "physics_chemistry",
+    "subCategory": "酸と塩基",
+    "type": "marubatsu",
+    "question": "pHが7より小さい水溶液はアルカリ性である。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 1,
+    "explanation": "pH7が中性で、7より小さいと酸性、7より大きいとアルカリ（塩基）性です。"
+  },
+  {
+    "id": "pc-019",
+    "category": "physics_chemistry",
+    "subCategory": "消火理論",
+    "type": "choice",
+    "question": "消火の方法と原理の組み合わせとして正しいものはどれか。",
+    "choices": [
+      "ガスの元栓を閉める ― 窒息消火",
+      "燃焼物に泡をかぶせる ― 窒息消火",
+      "水をかけて温度を下げる ― 除去消火",
+      "ハロゲン化物で燃焼の連鎖反応を止める ― 冷却消火",
+      "ろうそくの炎を吹き消す ― 抑制消火"
+    ],
+    "answerIndex": 1,
+    "explanation": "泡で空気を遮断するのは窒息消火です。元栓を閉める・吹き消すのは除去消火、注水は冷却消火、ハロゲン化物は抑制（負触媒）消火です。"
+  },
+  {
+    "id": "prop-001",
+    "category": "properties_extinguishing",
+    "subCategory": "第4類共通",
+    "type": "marubatsu",
+    "question": "第4類危険物の蒸気は一般に空気より重く、低所に滞留しやすい。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 0,
+    "explanation": "蒸気比重は1より大きいものが多く、くぼみや床面近くにたまりやすいので、換気は低所から排出します。"
+  },
+  {
+    "id": "prop-002",
+    "category": "properties_extinguishing",
+    "subCategory": "第4類共通",
+    "type": "marubatsu",
+    "question": "第4類危険物は一般に水より重く、水によく溶ける。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 1,
+    "explanation": "多くは水より軽く（比重1未満）、水に溶けにくいです。そのため注水すると燃えた液面が広がり危険です。"
+  },
+  {
+    "id": "prop-003",
+    "category": "properties_extinguishing",
+    "subCategory": "第4類共通",
+    "type": "marubatsu",
+    "question": "第4類危険物の多くは電気の不導体であり、静電気が蓄積しやすい。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 0,
+    "explanation": "ガソリンや灯油などは流動・ろ過の際に静電気が発生・蓄積しやすく、火花で引火するおそれがあります。"
+  },
+  {
+    "id": "prop-004",
+    "category": "properties_extinguishing",
+    "subCategory": "消火",
+    "type": "marubatsu",
+    "question": "第4類危険物の火災には、棒状の注水による消火が効果的である。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 1,
+    "explanation": "多くは水に浮くため注水で火面が拡大します。泡、二酸化炭素、粉末、ハロゲン化物による窒息消火が有効です。"
+  },
+  {
+    "id": "prop-005",
+    "category": "properties_extinguishing",
+    "subCategory": "消火",
+    "type": "marubatsu",
+    "question": "アルコールやアセトンなどの水溶性液体の火災には、水溶性液体用泡消火薬剤（耐アルコール泡）を使用する。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 0,
+    "explanation": "一般の泡は水溶性液体に溶けて消えてしまうため、耐アルコール泡を使います。"
+  },
+  {
+    "id": "prop-006",
+    "category": "properties_extinguishing",
+    "subCategory": "消火",
+    "type": "choice",
+    "question": "ガソリン火災の消火に適さないものはどれか。",
+    "choices": [
+      "泡消火剤",
+      "二酸化炭素消火剤",
+      "粉末消火剤",
+      "棒状の強化液",
+      "ハロゲン化物消火剤"
+    ],
+    "answerIndex": 3,
+    "explanation": "棒状の水・強化液は油面を広げるので不適です（強化液は霧状なら適応）。"
+  },
+  {
+    "id": "prop-007",
+    "category": "properties_extinguishing",
+    "subCategory": "ガソリン",
+    "type": "marubatsu",
+    "question": "自動車ガソリンの引火点は−40℃以下である。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 0,
+    "explanation": "非常に低い温度でも引火する危険性があります。発火点は約300℃、燃焼範囲は1.4〜7.6vol%です。"
+  },
+  {
+    "id": "prop-008",
+    "category": "properties_extinguishing",
+    "subCategory": "ガソリン",
+    "type": "marubatsu",
+    "question": "自動車ガソリンはオレンジ系の色に着色されている。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 0,
+    "explanation": "灯油などと区別するため、オレンジ系に着色されています。"
+  },
+  {
+    "id": "prop-009",
+    "category": "properties_extinguishing",
+    "subCategory": "灯油・軽油",
+    "type": "marubatsu",
+    "question": "灯油の引火点は常温（20℃）より低い。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 1,
+    "explanation": "灯油の引火点は40℃以上です。ただし霧状にしたり布にしみ込ませたりすると、引火点以下でも火がつきやすくなります。"
+  },
+  {
+    "id": "prop-010",
+    "category": "properties_extinguishing",
+    "subCategory": "灯油・軽油",
+    "type": "marubatsu",
+    "question": "灯油にガソリンが混ざると、引火しやすくなり危険である。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 0,
+    "explanation": "ガソリンが混入すると引火点が下がり、常温でも引火するおそれがあります。"
+  },
+  {
+    "id": "prop-011",
+    "category": "properties_extinguishing",
+    "subCategory": "灯油・軽油",
+    "type": "choice",
+    "question": "軽油の性状として誤っているものはどれか。",
+    "choices": [
+      "第2石油類に該当する",
+      "引火点は45℃以上である",
+      "水より軽い",
+      "淡黄色または淡褐色の液体である",
+      "水によく溶ける"
+    ],
+    "answerIndex": 4,
+    "explanation": "軽油は水に溶けません。比重は約0.85で水より軽く、ディーゼル機関の燃料に使われます。"
+  },
+  {
+    "id": "prop-012",
+    "category": "properties_extinguishing",
+    "subCategory": "特殊引火物",
+    "type": "marubatsu",
+    "question": "二硫化炭素は水より重く水に溶けないため、水中に貯蔵（水没貯蔵）する。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 0,
+    "explanation": "比重約1.3で水に沈みます。可燃性蒸気の発生を防ぐため水を張って貯蔵します。"
+  },
+  {
+    "id": "prop-013",
+    "category": "properties_extinguishing",
+    "subCategory": "特殊引火物",
+    "type": "marubatsu",
+    "question": "ジエチルエーテルは引火点が非常に低く、燃焼範囲も広い。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 0,
+    "explanation": "引火点は−45℃、燃焼範囲は1.9〜36vol%です。日光で爆発性の過酸化物が生じるため冷暗所で密栓します。"
+  },
+  {
+    "id": "prop-014",
+    "category": "properties_extinguishing",
+    "subCategory": "アルコール類",
+    "type": "marubatsu",
+    "question": "メタノールは毒性があり、燃えるときの炎の色が淡く見えにくい。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 0,
+    "explanation": "メタノールは飲むと失明などの中毒を起こします。炎が見えにくいので火災に気づきにくい点に注意します。"
+  },
+  {
+    "id": "prop-015",
+    "category": "properties_extinguishing",
+    "subCategory": "第1石油類",
+    "type": "marubatsu",
+    "question": "ベンゼンやトルエンは水溶性液体であるため、指定数量は400Lである。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 1,
+    "explanation": "ベンゼン・トルエンは非水溶性の第1石油類で、指定数量は200Lです。ベンゼンの蒸気は毒性が強いです。"
+  },
+  {
+    "id": "prop-016",
+    "category": "properties_extinguishing",
+    "subCategory": "第2石油類",
+    "type": "marubatsu",
+    "question": "酢酸は第2石油類の水溶性液体であり、低温（約17℃）で凝固する。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 0,
+    "explanation": "純粋な酢酸（氷酢酸）は約17℃で凝固します。水によく溶け、腐食性があります。"
+  },
+  {
+    "id": "prop-017",
+    "category": "properties_extinguishing",
+    "subCategory": "動植物油類",
+    "type": "marubatsu",
+    "question": "動植物油類のうち、よう素価の大きい乾性油ほど自然発火しやすい。",
+    "choices": [
+      "○",
+      "×"
+    ],
+    "answerIndex": 0,
+    "explanation": "よう素価130以上が乾性油（アマニ油、キリ油など）で、空気中で酸化しやすく自然発火の危険があります。"
+  },
+  {
+    "id": "prop-018",
+    "category": "properties_extinguishing",
+    "subCategory": "貯蔵・取扱い",
+    "type": "choice",
+    "question": "第4類危険物の貯蔵・取扱いとして誤っているものはどれか。",
+    "choices": [
+      "容器は密栓して冷暗所に保管する",
+      "可燃性蒸気は屋外の高所に排出する",
+      "静電気が発生しないよう流速を遅くする",
+      "火気や高温体に近づけない",
+      "容器は満杯にして空間を残さない"
+    ],
+    "answerIndex": 4,
+    "explanation": "液温上昇による体積膨張で容器が破損するおそれがあるため、空間容積を残します。"
+  }
+]
